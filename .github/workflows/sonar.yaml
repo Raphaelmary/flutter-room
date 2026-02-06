@@ -50,7 +50,7 @@
 
 #       # Run SonarQube analysis
 #       - name: Run SonarQube Scan
-#         uses: SonarSource/sonarqube-scan-action@v4
+#         uses: SonarSource/sonarqube-scan-action@v6
 #         env:
 #           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Required for PR context
 #           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -120,7 +120,7 @@
 
 #       # Run SonarQube analysis
 #       - name: Run SonarQube Scan
-#         uses: SonarSource/sonarqube-scan-action@v4
+#         uses: SonarSource/sonarqube-scan-action@v6
 #         env:
 #           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 #           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -184,7 +184,7 @@
 
 #       # Run SonarQube analysis
 #       - name: Run SonarQube Scan
-#         uses: SonarSource/sonarqube-scan-action@v4
+#         uses: SonarSource/sonarqube-scan-action@v6
 #         env:
 #           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 #           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
@@ -253,7 +253,7 @@ jobs:
 
       # Run SonarQube analysis
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v4
+        uses: SonarSource/sonarqube-scan-action@v6
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
